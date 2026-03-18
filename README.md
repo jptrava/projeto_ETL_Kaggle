@@ -101,4 +101,5 @@ Para não consumir memória do seu computador após o uso, encerre os serviços:
 ## 👨‍💻 Autor
 **João Santos**
 *Estudante de Análise e Desenvolvimento de Sistemas | Foco em Engenharia de Dados e Backend*
+
 [LinkedIn](https://linkedin.com/in/joaopedrodesantos) | [GitHub](https://github.com/jptrava)
