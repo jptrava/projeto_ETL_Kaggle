@@ -1,0 +1,12 @@
+transformacoes_olist:
+  outputs:
+    dev:
+      type: postgres
+      threads: 4
+      host: localhost
+      port: 5432
+      user: admin
+      pass: password123
+      dbname: dw_portfolio
+      schema: analytics
+  target: dev
