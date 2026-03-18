@@ -43,7 +43,7 @@ Antes de começar, você precisará ter instalado em sua máquina:
 
 **1. Clone o repositório**
 
-    git clone https://github.com/SEU_USUARIO/projeto_ETL_Kaggle.git
+    git clone https://github.com/jptrava/projeto_ETL_Kaggle.git
     cd projeto_ETL_Kaggle
 
 **2. Suba a infraestrutura do Banco de Dados**
